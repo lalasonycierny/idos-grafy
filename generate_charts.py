@@ -147,17 +147,23 @@ html_content = f"""
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>IDOS - Pokročilé štatistiky obsadenosti</title>
     <style>
-        body {{ background-color: #111; color: #eee; font-family: sans-serif; margin: 0; padding: 20px; display: flex; flex-direction: column; align-items: center; }}
-        h1 {{ color: #fff; }}
-        h2 {{ color: #f0a500; margin-top: 40px; width: 90%; max-width: 1200px; border-bottom: 1px solid #333; padding-bottom: 10px; }}
-        .container {{ width: 90%; max-width: 1200px; margin-top: 10px; }}
-        table {{ width: 90%; max-width: 1200px; border-collapse: collapse; margin-top: 15px; background-color: #1a1a1a; }}
-        th, td {{ padding: 12px 15px; text-align: left; border-bottom: 1px solid #333; }}
-        th {{ background-color: #2c2c2c; color: #f0a500; }}
+        :root {{ color-scheme: dark; }}
+        * {{ box-sizing: border-box; }}
+        body {{ background:#0e141b; color:#e8eef4; font-family:system-ui,sans-serif; margin:0; padding:24px 14px 48px; display:flex; flex-direction:column; align-items:center; }}
+        h1 {{ font-size:1.6rem; margin:.2em 0; text-align:center; }}
+        .sub {{ color:#9db0c0; margin-bottom:10px; text-align:center; }}
+        h2 {{ color:#ffb300; margin-top:42px; width:100%; max-width:1200px; border-bottom:2px solid #1565c0; padding-bottom:8px; font-size:1.2rem; }}
+        .container {{ width:100%; max-width:1200px; margin-top:10px; background:#16202b; border:1px solid #2a3948; border-radius:12px; padding:8px; overflow-x:auto; }}
+        table {{ width:100%; max-width:1200px; border-collapse:collapse; margin-top:15px; background:#16202b; border-radius:12px; overflow:hidden; }}
+        th, td {{ padding:10px 14px; text-align:left; border-bottom:1px solid #2a3948; }}
+        th {{ background:#1d2a38; color:#ffb300; }}
+        tr:hover td {{ background:#1a2836; }}
+        @media (max-width:640px) {{ body {{ padding:14px 8px 32px; }} th,td {{ padding:8px; font-size:.9rem; }} }}
     </style>
 </head>
 <body>
     <h1>Súhrnné štatistiky obsadenosti vlakov</h1>
+    <p class="sub">Aktualizované automaticky každých 6 hodín · <a href="index.html" style="color:#64b5f6">história a grafy</a></p>
     <div class="container">{pio.to_html(fig1, full_html=False, include_plotlyjs='cdn')}</div>
     <h2>2. Plnenie jednotlivých vozňov</h2>
     <div class="container">{pio.to_html(fig2, full_html=False, include_plotlyjs=False)}</div>
