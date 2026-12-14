@@ -3,9 +3,6 @@ name: Generate IDOS Charts
 on:
   schedule:
     - cron: '0 */6 * * *'
-  push:
-    branches:
-      - main
   workflow_dispatch:
 
 concurrency:
@@ -21,16 +18,13 @@ jobs:
     steps:
     - name: Checkout repository
       uses: actions/checkout@v4
-
-    - name: Pull remote changes
-      run: |
-        git fetch origin main
-        git reset --hard origin/main
+      with:
+       fetch-depth: 1
 
     - name: Set up Python
       uses: actions/setup-python@v5
       with:
-        python-version: '3.10'
+        python-version: '3.12'
 
     - name: Install dependencies
       run: |
