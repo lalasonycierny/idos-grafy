@@ -6,18 +6,21 @@ import plotly.io as pio
 import re
 
 # 1. Načítanie dát - OPRAVENÁ PÔVODNÁ FUNKČNÁ URL
-url = "https://github.io"
 try:
-    df = pd.read_csv(url)
-except Exception as e:
-    print(f"Nepodarilo sa načítať dáta z URL, skúšam lokálny súbor. Chyba: {e}")
     df = pd.read_csv("data/obsadenost_data.csv")
+except Exception as e:
+    print(f"Lokálny súbor nedostupný, skúšam URL. Chyba: {e}")
+    df = pd.read_csv("https://raw.githubusercontent.com/lalasonycierny/idos-grafy/main/data/obsadenost_data.csv")
 
 # Úprava dátových typov
 df['cas'] = pd.to_datetime(df['cas'])
 df['den'] = pd.to_datetime(df['den'])
 df['hodina'] = df['cas'].dt.hour
 df['den_v_tyzdni'] = df['den'].dt.day_name()
+if 'trasa' not in df.columns:
+    df['trasa'] = 'Neznáma trasa'
+_cas_odchodu = df['vlak_popis'].astype(str).str.extract(r'(\d{2}):(\d{2})')
+df['hodina_odchodu'] = pd.to_numeric(_cas_odchodu[0], errors='coerce')
 
 # Pomocná tabuľka pre stabilný prepočet kapacity a indexov
 idx_last = df.groupby(['den', 'vlak', 'vozen'])['cas'].idxmax()
@@ -132,6 +135,76 @@ df_fluktuacia = df_fluktuacia.sort_values(by='Index fluktuácie (%)', ascending=
 fig7 = px.bar(df_fluktuacia, x='vlak', y='Index fluktuácie (%)', title='Index stability: Ktoré vlaky trpia najväčším počtom stornovaných lístkov?', text_auto=True)
 fig7.update_layout(template="plotly_dark")
 
+
+# ==============================================================================
+# KPI A ĎALŠIE ŠTATISTIKY
+# ==============================================================================
+PLOTLY_CONFIG = {'responsive': True, 'displaylogo': False}
+def uprav_fig(fig, height=460):
+    fig.update_layout(template="plotly_dark", autosize=True, height=height,
+                      margin=dict(l=55, r=25, t=65, b=55),
+                      legend=dict(orientation='h', yanchor='bottom', y=1.02, x=0))
+    return fig
+
+for _f in (fig1, fig2, fig3, fig4, fig5, fig6, fig7):
+    uprav_fig(_f)
+fig1.update_layout(height=560)
+fig2.update_layout(height=620)
+
+# Finálna obsadenosť celého vlaku (vážená kapacitou vozňov)
+df_vlak_den = df_last.groupby(['den', 'trasa', 'vlak', 'vlak_popis', 'hodina_odchodu'], dropna=False).agg(
+    volne=('volne', 'sum'), kapacita=('kapacita', 'sum')).reset_index()
+df_vlak_den['obsadenost_pct'] = ((df_vlak_den['kapacita'] - df_vlak_den['volne']) /
+                                 df_vlak_den['kapacita'] * 100).clip(0, 100)
+
+kpi_priemer = df_vlak_den['obsadenost_pct'].mean()
+kpi_plne = (df_vlak_den['obsadenost_pct'] >= 90).mean() * 100
+kpi_vlakov = df_vlak_den['vlak'].nunique()
+kpi_dni = df_vlak_den['den'].nunique()
+kpi_od = df['cas'].min().strftime('%d.%m.%Y')
+kpi_do = df['cas'].max().strftime('%d.%m.%Y %H:%M')
+_naj = df_vlak_den.groupby(['vlak', 'trasa'])['obsadenost_pct'].agg(['mean', 'count']).reset_index()
+_naj = _naj[_naj['count'] >= 5].sort_values('mean', ascending=False)
+kpi_najplnsi = f"{_naj.iloc[0]['vlak']} ({_naj.iloc[0]['mean']:.0f} %)" if len(_naj) else '—'
+kpi_najtrasa = _naj.iloc[0]['trasa'] if len(_naj) else ''
+
+# Najplnšie vlaky
+df_top = _naj.head(10).sort_values('mean')
+df_top['popis'] = df_top['vlak'] + ' · ' + df_top['trasa']
+fig8 = px.bar(df_top, x='mean', y='popis', orientation='h', text_auto='.0f',
+              color='mean', color_continuous_scale=['#2e7d32', '#ffb300', '#c62828'],
+              range_color=[0, 100],
+              labels={'mean': 'Priemerná finálna obsadenosť (%)', 'popis': ''},
+              title='10 najplnších vlakov (priemer, min. 5 dní merania)')
+uprav_fig(fig8, 480); fig8.update_layout(coloraxis_showscale=False, xaxis_range=[0, 100])
+
+# Obsadenosť trás
+df_trasy = df_vlak_den.groupby('trasa')['obsadenost_pct'].agg(['mean', 'count']).reset_index().sort_values('mean', ascending=False)
+fig9 = px.bar(df_trasy, x='trasa', y='mean', text_auto='.1f', color='mean',
+              color_continuous_scale=['#2e7d32', '#ffb300', '#c62828'], range_color=[0, 100],
+              labels={'mean': 'Priemerná finálna obsadenosť (%)', 'trasa': 'Trasa'},
+              title='Obsadenosť podľa trasy', hover_data=['count'])
+uprav_fig(fig9); fig9.update_layout(coloraxis_showscale=False, yaxis_range=[0, 100])
+
+# Heatmapa deň v týždni × hodina odchodu
+df_heat = df_vlak_den.dropna(subset=['hodina_odchodu']).copy()
+df_heat['den_sk'] = df_heat['den'].dt.day_name().map(sk_dni)
+_pivot = df_heat.pivot_table(index='den_sk', columns='hodina_odchodu',
+                             values='obsadenost_pct', aggfunc='mean')
+_pivot = _pivot.reindex([sk_dni[d] for d in poradie_dni])
+fig10 = px.imshow(_pivot, labels=dict(x='Hodina odchodu', y='', color='Obsadenosť (%)'),
+                  color_continuous_scale=['#1b5e20', '#ffb300', '#b71c1c'], zmin=0, zmax=100,
+                  text_auto='.0f', title='Kedy je najplnšie: deň v týždni × hodina odchodu (%)')
+uprav_fig(fig10, 440)
+
+# Rozdelenie finálnej obsadenosti
+fig11 = px.histogram(df_vlak_den, x='obsadenost_pct', nbins=20, color_discrete_sequence=['#42a5f5'],
+                     labels={'obsadenost_pct': 'Finálna obsadenosť vlaku (%)'},
+                     title='Rozdelenie finálnej obsadenosti vlakov')
+fig11.add_vline(x=90, line_dash='dash', line_color='#ef5350', annotation_text='90 %')
+uprav_fig(fig11)
+fig11.update_layout(yaxis_title='Počet vlakodní', bargap=0.05)
+
 # --- Tabuľka storn ---
 df_storna = df_predaj[df_predaj['zmena'] > 0].sort_values('cas', ascending=False).head(15)
 storna_rows = ""
@@ -158,26 +231,46 @@ html_content = f"""
         th, td {{ padding:10px 14px; text-align:left; border-bottom:1px solid #2a3948; }}
         th {{ background:#1d2a38; color:#ffb300; }}
         tr:hover td {{ background:#1a2836; }}
+        .kpis {{ display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; width:100%; max-width:1200px; margin-top:14px; }}
+        .kpi {{ background:#16202b; border:1px solid #2a3948; border-top:3px solid #ffb300; border-radius:12px; padding:14px 16px; }}
+        .kpi b {{ display:block; font-size:1.45rem; line-height:1.15; }}
+        .kpi span {{ color:#9db0c0; font-size:.88rem; }}
         @media (max-width:640px) {{ body {{ padding:14px 8px 32px; }} th,td {{ padding:8px; font-size:.9rem; }} }}
     </style>
 </head>
 <body>
     <h1>Súhrnné štatistiky obsadenosti vlakov</h1>
     <p class="sub">Aktualizované automaticky každých 6 hodín · <a href="index.html" style="color:#64b5f6">história a grafy</a></p>
-    <div class="container">{pio.to_html(fig1, full_html=False, include_plotlyjs='cdn')}</div>
+    <div class="kpis">
+        <div class="kpi"><b>{kpi_priemer:.1f} %</b><span>priemerná finálna obsadenosť</span></div>
+        <div class="kpi"><b>{kpi_najplnsi}</b><span>najplnší vlak · {kpi_najtrasa}</span></div>
+        <div class="kpi"><b>{kpi_plne:.1f} %</b><span>vlakodní obsadených na 90 % a viac</span></div>
+        <div class="kpi"><b>{kpi_vlakov}</b><span>sledovaných vlakov za {kpi_dni} dní</span></div>
+        <div class="kpi"><b>{kpi_do}</b><span>posledné dáta (od {kpi_od})</span></div>
+    </div>
+    <h2>1. Vývoj voľných miest</h2>
+    <div class="container">{pio.to_html(fig1, full_html=False, include_plotlyjs='cdn', config=PLOTLY_CONFIG)}</div>
     <h2>2. Plnenie jednotlivých vozňov</h2>
-    <div class="container">{pio.to_html(fig2, full_html=False, include_plotlyjs=False)}</div>
+    <div class="container">{pio.to_html(fig2, full_html=False, include_plotlyjs=False, config=PLOTLY_CONFIG)}</div>
     <h2>3. Dynamika nákupov a storna počas dňa</h2>
-    <div class="container">{pio.to_html(fig3, full_html=False, include_plotlyjs=False)}</div>
+    <div class="container">{pio.to_html(fig3, full_html=False, include_plotlyjs=False, config=PLOTLY_CONFIG)}</div>
     <h2>4. Vyťaženosť v dňoch týždňa (Návrh 1)</h2>
-    <div class="container">{pio.to_html(fig4, full_html=False, include_plotlyjs=False)}</div>
+    <div class="container">{pio.to_html(fig4, full_html=False, include_plotlyjs=False, config=PLOTLY_CONFIG)}</div>
     <h2>5. Kedy ľudia kupujú lístky pred odchodom (Návrh 2)</h2>
-    <div class="container">{pio.to_html(fig5, full_html=False, include_plotlyjs=False)}</div>
+    <div class="container">{pio.to_html(fig5, full_html=False, include_plotlyjs=False, config=PLOTLY_CONFIG)}</div>
     <h2>6. Vyťaženosť spojov podľa kategórie dňa (Návrh 3)</h2>
-    <div class="container">{pio.to_html(fig6, full_html=False, include_plotlyjs=False)}</div>
+    <div class="container">{pio.to_html(fig6, full_html=False, include_plotlyjs=False, config=PLOTLY_CONFIG)}</div>
     <h2>7. Index fluktuácie a storna lístkov (Návrh 4)</h2>
-    <div class="container">{pio.to_html(fig7, full_html=False, include_plotlyjs=False)}</div>
-    <h2>8. Posledné zaznamenané uvoľnenia miest (Storná)</h2>
+    <div class="container">{pio.to_html(fig7, full_html=False, include_plotlyjs=False, config=PLOTLY_CONFIG)}</div>
+    <h2>8. Najplnšie vlaky</h2>
+    <div class="container">{pio.to_html(fig8, full_html=False, include_plotlyjs=False, config=PLOTLY_CONFIG)}</div>
+    <h2>9. Obsadenosť podľa trasy</h2>
+    <div class="container">{pio.to_html(fig9, full_html=False, include_plotlyjs=False, config=PLOTLY_CONFIG)}</div>
+    <h2>10. Kedy je najplnšie</h2>
+    <div class="container">{pio.to_html(fig10, full_html=False, include_plotlyjs=False, config=PLOTLY_CONFIG)}</div>
+    <h2>11. Rozdelenie obsadenosti</h2>
+    <div class="container">{pio.to_html(fig11, full_html=False, include_plotlyjs=False, config=PLOTLY_CONFIG)}</div>
+    <h2>12. Posledné zaznamenané uvoľnenia miest (Storná)</h2>
     <table>
         <thead><tr><th>Čas detekcie</th><th>Vlak</th><th>Vozeň</th><th>Počet vrátených miest</th></tr></thead>
         <tbody>{storna_rows if storna_rows else '<tr><td colspan="4">Žiadne nedávne storná.</td></tr>'}</tbody>
