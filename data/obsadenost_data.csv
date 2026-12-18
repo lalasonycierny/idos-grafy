@@ -115049,15 +115049,15 @@
 2026-12-18 12:50:17,KE-BA,Košice → Bratislava,R10 (Ex 618),Vůz 7,45,2026-12-18,R10 (Ex 618) - odchod 13:07
 2026-12-18 12:50:17,KE-BA,Košice → Bratislava,R10 (Ex 618),Vůz 8,53,2026-12-18,R10 (Ex 618) - odchod 13:07
 2026-12-18 12:50:17,KE-BA,Košice → Bratislava,R10 (Ex 618),Vůz 9,26,2026-12-18,R10 (Ex 618) - odchod 13:07
-2026-12-18 12:58:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 1,0,2026-12-18,Ex 621 - odchod po 12:58
-2026-12-18 12:58:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 10,16,2026-12-18,Ex 621 - odchod po 12:58
-2026-12-18 12:58:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 3,3,2026-12-18,Ex 621 - odchod po 12:58
-2026-12-18 12:58:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 4,4,2026-12-18,Ex 621 - odchod po 12:58
-2026-12-18 12:58:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 5,2,2026-12-18,Ex 621 - odchod po 12:58
-2026-12-18 12:58:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 6,4,2026-12-18,Ex 621 - odchod po 12:58
-2026-12-18 12:58:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 7,8,2026-12-18,Ex 621 - odchod po 12:58
-2026-12-18 12:58:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 8,10,2026-12-18,Ex 621 - odchod po 12:58
-2026-12-18 12:58:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 9,17,2026-12-18,Ex 621 - odchod po 12:58
+2026-12-18 12:58:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 1,0,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 12:58:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 10,16,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 12:58:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 3,3,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 12:58:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 4,4,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 12:58:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 5,2,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 12:58:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 6,4,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 12:58:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 7,8,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 12:58:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 8,10,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 12:58:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 9,17,2026-12-18,Ex 621 - odchod 13:42
 2026-12-18 12:59:28,VR-BA,Vrútky → Bratislava,R10 (Ex 612),Vůz 1,0,2026-12-18,R10 (Ex 612) - odchod 13:09
 2026-12-18 12:59:28,VR-BA,Vrútky → Bratislava,R10 (Ex 612),Vůz 3,4,2026-12-18,R10 (Ex 612) - odchod 13:09
 2026-12-18 12:59:28,VR-BA,Vrútky → Bratislava,R10 (Ex 612),Vůz 4,6,2026-12-18,R10 (Ex 612) - odchod 13:09
@@ -115083,3 +115083,165 @@
 2026-12-18 13:01:08,KE-BA,Košice → Bratislava,R10 (Ex 618),Vůz 7,47,2026-12-18,R10 (Ex 618) - odchod 13:07
 2026-12-18 13:01:08,KE-BA,Košice → Bratislava,R10 (Ex 618),Vůz 8,48,2026-12-18,R10 (Ex 618) - odchod 13:07
 2026-12-18 13:01:08,KE-BA,Košice → Bratislava,R10 (Ex 618),Vůz 9,23,2026-12-18,R10 (Ex 618) - odchod 13:07
+2026-12-18 13:08:55,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 10,15,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:08:55,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 3,3,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:08:55,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 4,3,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:08:55,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 5,2,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:08:55,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 6,4,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:08:55,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 7,8,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:08:55,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 8,9,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:08:55,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 9,11,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:10:15,BA-KE,Bratislava → Košice,Ex 621,Vůz 1,0,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:10:15,BA-KE,Bratislava → Košice,Ex 621,Vůz 10,14,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:10:15,BA-KE,Bratislava → Košice,Ex 621,Vůz 3,3,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:10:15,BA-KE,Bratislava → Košice,Ex 621,Vůz 4,3,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:10:15,BA-KE,Bratislava → Košice,Ex 621,Vůz 5,2,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:10:15,BA-KE,Bratislava → Košice,Ex 621,Vůz 6,4,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:10:15,BA-KE,Bratislava → Košice,Ex 621,Vůz 7,8,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:10:15,BA-KE,Bratislava → Košice,Ex 621,Vůz 8,9,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:10:15,BA-KE,Bratislava → Košice,Ex 621,Vůz 9,10,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:11:32,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 1,0,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:11:32,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 3,19,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:11:32,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 4,13,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:11:32,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 7,52,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:11:32,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 8,63,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:18:49,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 10,13,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:18:49,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 3,3,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:18:49,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 4,2,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:18:49,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 5,1,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:18:49,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 6,4,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:18:49,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 7,7,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:18:49,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 8,8,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:18:49,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 9,8,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:19:30,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 1,0,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:19:30,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 3,7,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:19:30,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 4,7,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:19:30,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 5,16,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:19:30,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 6,17,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:19:30,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 7,27,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:19:30,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 8,46,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:19:30,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 9,48,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:20:53,BA-KE,Bratislava → Košice,Ex 621,Vůz 10,10,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:20:53,BA-KE,Bratislava → Košice,Ex 621,Vůz 3,3,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:20:53,BA-KE,Bratislava → Košice,Ex 621,Vůz 4,3,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:20:53,BA-KE,Bratislava → Košice,Ex 621,Vůz 5,1,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:20:53,BA-KE,Bratislava → Košice,Ex 621,Vůz 8,8,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:20:53,BA-KE,Bratislava → Košice,Ex 621,Vůz 9,4,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:21:36,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 1,0,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:21:36,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 3,16,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:21:36,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 4,13,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:21:36,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 5,17,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:21:36,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 6,37,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:21:36,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 7,43,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:21:36,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 8,63,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:28:53,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 10,8,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:28:53,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 3,3,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:28:53,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 4,2,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:28:53,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 5,1,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:28:53,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 6,1,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:28:53,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 7,6,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:28:53,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 8,8,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:28:53,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 9,5,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:29:37,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 1,0,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:29:37,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 3,7,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:29:37,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 4,6,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:29:37,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 5,16,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:29:37,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 6,17,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:29:37,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 7,26,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:29:37,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 8,45,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:29:37,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 9,48,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:30:22,BA-KE,Bratislava → Košice,Ex 621,Vůz 1,0,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:30:22,BA-KE,Bratislava → Košice,Ex 621,Vůz 10,8,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:30:22,BA-KE,Bratislava → Košice,Ex 621,Vůz 3,3,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:30:22,BA-KE,Bratislava → Košice,Ex 621,Vůz 4,2,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:30:22,BA-KE,Bratislava → Košice,Ex 621,Vůz 5,1,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:30:22,BA-KE,Bratislava → Košice,Ex 621,Vůz 6,1,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:30:22,BA-KE,Bratislava → Košice,Ex 621,Vůz 7,6,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:30:22,BA-KE,Bratislava → Košice,Ex 621,Vůz 8,7,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:30:22,BA-KE,Bratislava → Košice,Ex 621,Vůz 9,3,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:31:06,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 1,0,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:31:06,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 3,13,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:31:06,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 4,12,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:31:06,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 5,17,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:31:06,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 6,36,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:31:06,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 7,43,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:31:06,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 8,63,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:38:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 1,0,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:38:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 10,9,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:38:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 3,3,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:38:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 4,2,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:38:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 5,1,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:38:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 6,1,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:38:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 7,7,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:38:48,BA-VR,Bratislava → Vrútky,Ex 621,Vůz 8,7,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:39:37,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 1,0,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:39:37,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 3,7,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:39:37,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 4,6,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:39:37,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 5,16,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:39:37,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 6,17,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:39:37,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 7,26,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:39:37,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 8,43,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:39:37,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 9,48,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:40:28,BA-KE,Bratislava → Košice,Ex 621,Vůz 1,0,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:40:28,BA-KE,Bratislava → Košice,Ex 621,Vůz 10,9,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:40:28,BA-KE,Bratislava → Košice,Ex 621,Vůz 3,3,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:40:28,BA-KE,Bratislava → Košice,Ex 621,Vůz 4,2,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:40:28,BA-KE,Bratislava → Košice,Ex 621,Vůz 5,2,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:40:28,BA-KE,Bratislava → Košice,Ex 621,Vůz 6,1,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:40:28,BA-KE,Bratislava → Košice,Ex 621,Vůz 7,6,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:40:28,BA-KE,Bratislava → Košice,Ex 621,Vůz 8,7,2026-12-18,Ex 621 - odchod 13:42
+2026-12-18 13:41:09,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 1,0,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:41:09,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 3,13,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:41:09,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 4,12,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:41:09,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 5,17,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:41:09,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 6,36,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:41:09,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 7,41,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:41:09,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 8,60,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:48:40,BA-VR,Bratislava → Vrútky,Ex 45,Vůz 401,0,2026-12-18,Ex 45 - odchod 14:42
+2026-12-18 13:48:40,BA-VR,Bratislava → Vrútky,Ex 45,Vůz 403,1,2026-12-18,Ex 45 - odchod 14:42
+2026-12-18 13:48:40,BA-VR,Bratislava → Vrútky,Ex 45,Vůz 404,3,2026-12-18,Ex 45 - odchod 14:42
+2026-12-18 13:48:40,BA-VR,Bratislava → Vrútky,Ex 45,Vůz 405,2,2026-12-18,Ex 45 - odchod 14:42
+2026-12-18 13:48:40,BA-VR,Bratislava → Vrútky,Ex 45,Vůz 406,1,2026-12-18,Ex 45 - odchod 14:42
+2026-12-18 13:48:40,BA-VR,Bratislava → Vrútky,Ex 45,Vůz 407,3,2026-12-18,Ex 45 - odchod 14:42
+2026-12-18 13:48:40,BA-VR,Bratislava → Vrútky,Ex 45,Vůz 408,3,2026-12-18,Ex 45 - odchod 14:42
+2026-12-18 13:49:19,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 1,0,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:49:19,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 3,7,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:49:19,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 4,6,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:49:19,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 5,15,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:49:19,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 6,17,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:49:19,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 7,26,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:49:19,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 8,44,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:49:19,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 9,47,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:49:56,BA-KE,Bratislava → Košice,Ex 45,Vůz 401,0,2026-12-18,Ex 45 - odchod 14:42
+2026-12-18 13:49:56,BA-KE,Bratislava → Košice,Ex 45,Vůz 403,1,2026-12-18,Ex 45 - odchod 14:42
+2026-12-18 13:49:56,BA-KE,Bratislava → Košice,Ex 45,Vůz 404,3,2026-12-18,Ex 45 - odchod 14:42
+2026-12-18 13:49:56,BA-KE,Bratislava → Košice,Ex 45,Vůz 405,2,2026-12-18,Ex 45 - odchod 14:42
+2026-12-18 13:49:56,BA-KE,Bratislava → Košice,Ex 45,Vůz 406,1,2026-12-18,Ex 45 - odchod 14:42
+2026-12-18 13:49:56,BA-KE,Bratislava → Košice,Ex 45,Vůz 407,3,2026-12-18,Ex 45 - odchod 14:42
+2026-12-18 13:49:56,BA-KE,Bratislava → Košice,Ex 45,Vůz 408,3,2026-12-18,Ex 45 - odchod 14:42
+2026-12-18 13:50:32,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 1,0,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:50:32,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 3,13,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:50:32,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 4,12,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:50:32,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 5,16,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:50:32,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 6,35,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:50:32,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 7,41,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:50:32,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 8,57,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 13:59:15,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 1,0,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:59:15,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 3,7,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:59:15,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 4,6,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:59:15,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 5,16,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:59:15,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 6,17,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:59:15,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 7,26,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:59:15,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 8,43,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:59:15,VR-BA,Vrútky → Bratislava,R10 (Ex 614),Vůz 9,47,2026-12-18,R10 (Ex 614) - odchod 14:09
+2026-12-18 13:59:41,BA-KE,Bratislava → Košice,Ex 45,Vůz 403,1,2026-12-18,Ex 45 - odchod 14:42
+2026-12-18 13:59:41,BA-KE,Bratislava → Košice,Ex 45,Vůz 404,3,2026-12-18,Ex 45 - odchod 14:42
+2026-12-18 13:59:41,BA-KE,Bratislava → Košice,Ex 45,Vůz 405,2,2026-12-18,Ex 45 - odchod 14:42
+2026-12-18 13:59:41,BA-KE,Bratislava → Košice,Ex 45,Vůz 406,1,2026-12-18,Ex 45 - odchod 14:42
+2026-12-18 14:00:16,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 1,0,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 14:00:16,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 3,13,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 14:00:16,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 4,12,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 14:00:16,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 5,16,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 14:00:16,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 6,34,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 14:00:16,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 7,38,2026-12-18,R10 (Ex 620) - odchod 14:07
+2026-12-18 14:00:16,KE-BA,Košice → Bratislava,R10 (Ex 620),Vůz 8,56,2026-12-18,R10 (Ex 620) - odchod 14:07
